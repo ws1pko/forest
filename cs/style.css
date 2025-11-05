@@ -1,0 +1,640 @@
+*{
+margin: 0px;
+padding: 0px;
+list-style: none;
+box-sizing: border-box;
+}
+.banner-main-top{
+width: 1440px;
+height: 810px;
+background-image: url(../img/Фон.png);
+background-repeat: no-repeat;
+  background-size: 100% 81%;
+   padding-top: 20px;
+}
+.nav{
+margin-left: 120px;
+    width: 926px;
+    height: 40px;
+
+    display: flex;
+}
+@font-face {
+    font-family: GT Eesti Pro Display;
+    src: url(../fonts/gteestiprodisplay_light.otf);
+    src: url(../fonts/gteestiprodisplay_bold.otf );  
+    src: url(../fonts/gteestiprodisplay_thin.otf);
+    
+}
+@font-face{
+font-family: GT Eesti Pro Display Regular;
+src: url(../fonts/gteestiprodisplay_regular.otf);
+}
+@font-face{
+font-family: GT Eesti Pro Display Bold;
+src: url(../fonts/gteestiprodisplay_ultrabold.otf);
+}
+@font-face {
+    font-family: GT Eesti Pro Display Meduim;
+   src: url(../fonts/gteestiprodisplay_medium.otf );
+}
+.nav-text-left{
+    font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 16px;
+color: white;
+line-height: 100%;
+letter-spacing: 2%;
+vertical-align: middle;
+margin-top: 10.5px;
+margin-left: 25px;
+display: flex;
+gap:23px;
+}
+.nav-text-left>li{
+height: 19px;}
+
+
+.nav-text-right{
+display: flex;
+margin-left: 171px;
+width: 338px;
+height: 20px;
+margin-top: 10px;
+}
+.nav-text-right>li{
+color: #FFFFFF;
+font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 16px;
+margin-top: 0.5px;
+line-height: 100%;
+letter-spacing: 2%;
+display: flex;
+align-items: center;
+height: 19px;
+margin-left: 10px;
+}
+.txt-with-button{
+width: 731px;
+height: 236px;
+margin-top: 101px;
+margin-left: 120px;
+color: white;
+}
+.txt-with-button>li:first-child{
+font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 24px;margin-bottom: 10px;
+line-height: 100%;
+letter-spacing: 2%;
+text-transform: uppercase;
+}
+.txt-with-button>li:nth-child(2){
+font-family: GT Eesti Pro Display Bold;
+font-weight: 700;
+font-style: Bold;
+font-size: 64px;
+line-height: 100%;
+letter-spacing: 4%;
+text-transform: uppercase;
+margin-bottom: 10px;
+}
+.txt-with-button>li:nth-child(3){
+font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.txt-with-button>a{
+width: 173px;
+height: 42px;
+background-color: #799A0D;
+margin-top: 30px;
+display: flex;
+justify-content: center;
+align-items: center;
+color: white;
+font-family: GT Eesti Pro Display Regular;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0.5px;
+text-align: center;
+vertical-align: middle;
+text-transform: uppercase;
+text-decoration: none;
+cursor: pointer;
+}
+.categories{
+background-color: rgb(255, 255, 255);
+width: 1200px;
+height: 309px;
+margin-left: 120px;
+margin-top: 104px;
+box-shadow: 2px 2px 15px 0px #0000001A;
+display: flex;
+border-radius: 4px;
+}
+
+.first-tab{
+width: 238px;
+height: 309px;
+padding-top: 53px;
+}
+.first-tab>img{
+margin-bottom: 24px;
+margin-left: 69px;
+}
+.li-1-first-trab{
+font-family: Roboto Condensed;
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+line-height: 118%;
+letter-spacing: 2%;
+text-align: center;
+text-transform: uppercase;
+margin-left: 13px;
+height: 42px;
+margin-bottom: 11px;
+}
+.li-2-first-tab{
+margin-left: 16px;
+font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 16px;
+line-height: 21px;
+letter-spacing: 0%;
+text-align: center;
+width: 206px;
+height: 84px;
+}
+
+.categories>img{
+height: 76px;
+margin-top: 116.5px;
+}
+
+.second-tab{
+width: 238px;
+height: 309px;
+padding-top: 47px;}
+.second-tab>img{
+margin-left: 72px;
+margin-bottom: 32px;
+}
+.li-1-second-tab{
+    font-family: Roboto Condensed;
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+line-height: 117%;
+letter-spacing: 2%;
+text-align: center;
+text-transform: uppercase;
+}
+.li-2-second-tab{
+font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 16px;
+margin-top: 22px;
+margin-left: 16px;
+line-height: 21px;
+letter-spacing: 0%;
+text-align: center;
+height: 84px;
+width: 208px;
+}
+
+.thirst-tab{
+width: 238px;
+height: 309px;
+padding-top: 43px;
+}
+.thirst-tab>img{
+margin-bottom: 29px;
+margin-left: 83px;
+}
+.li-1-thist-tab{
+margin-bottom: 22px;
+font-family: Roboto Condensed;
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+line-height: 117%;
+letter-spacing: 2%;
+text-align: center;
+text-transform: uppercase;
+
+}
+.li-2-thirst-tab{
+font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 16px;
+height: 84px;
+width: 208px;
+line-height: 21px;
+letter-spacing: 0%;
+margin-left: 16px;
+text-align: center;
+}
+.four-tab{
+width: 238px;
+height: 309px;
+padding-top: 43px;
+}
+.four-tab>img{
+    margin-left: 83px;
+    margin-bottom: 29px;
+}
+.li-1-four-tab{
+font-family: Roboto Condensed;
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;margin-left: 13px;
+margin-bottom: 22px;
+line-height: 117%;
+letter-spacing: 2%;
+text-align: center;
+text-transform: uppercase;
+}
+.li-2-four-tab{
+    font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 16px;
+height: 84px;
+width: 208px;
+line-height: 21px;
+letter-spacing: 0%;
+margin-left: 16px;
+text-align: center;
+}
+
+.last-tab{
+width: 238px;
+height: 309px;
+padding-top: 45px;
+}
+.last-tab>img{
+margin-left: 64px;
+margin-bottom: 25px;}
+.li-1-last-tab{
+font-family: Roboto Condensed;
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+margin-bottom: 11px;
+line-height: 118%;
+letter-spacing: 2%;
+text-align: center;
+text-transform: uppercase;
+}
+.li-2-last-tab{
+        font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 16px;
+height: 84px;
+width: 208px;
+line-height: 21px;
+letter-spacing: 0%;
+margin-left: 16px;
+text-align: center;
+
+}
+
+.about-company{
+margin-top: 70px;
+width: 1440px;
+background-image: url(../img/font\ dva.png);
+background-size: cover;
+background-repeat: none;
+height: 522px;
+padding-left: 335px;
+padding-top: 126px;
+}
+.li-about{
+font-family: GT Eesti Pro Display Regular;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+color: #8BAF13;
+
+box-shadow: 1px 1px 1px 0px #0000001A;
+height: 20px;
+}
+.li-quam{
+font-family: GT Eesti Pro Display Meduim;
+font-weight: 500;
+font-style: Medium;
+font-size: 30px;
+color: white;
+line-height: 100%;
+letter-spacing: 0px;
+width: 767px;
+margin-top: 20px;
+height: 70px;
+margin-bottom: 10px;
+}
+.li-sed{
+font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0px;
+color: white;
+width: 771px;
+height: 57px;
+}
+.about-company>a{
+width: 156px;
+border-radius: 3px;
+text-decoration: none;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 42px;
+background-color: #799A0D;
+font-family: GT Eesti Pro Display Regular;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0.5px;
+text-align: center;
+vertical-align: middle;
+text-transform: uppercase;
+color: white;
+margin-top: 35px;
+}
+.Our-products{
+    margin-top: 70px;
+    margin-left: 120px;
+    width: 1201.05px;
+    height: 466px;
+}
+.our-products-top{
+    display: flex;
+    width: 1201.05px;
+    height: 43px;
+}
+.our-products-top>li{
+font-family: GT Eesti Pro Display Regular;
+font-weight: 400;
+font-style: Regular;
+font-size: 30px;
+line-height: 100%;
+letter-spacing: 0px;
+margin-top: 8px;
+margin-left: 10px;
+
+width: 228px;
+height: 35px;
+}
+.our-products-top>a{
+display: flex;
+justify-content: center;
+align-items: center;
+width: 40px;
+height: 40px;
+border-radius: 100px;
+box-shadow: 2px 2px 15px 0px #0000001A;
+margin-top: 3px;
+}
+
+.our-products-bottom{
+display: flex;
+gap: 48px;
+margin-top: 30px;
+}
+.our-products-bottom>div>div{
+width: 264px;
+height: 315px;
+border-radius: 10px;
+box-shadow: 2px 2px 15px 0px #0000001A;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.our-prodict-li-1{
+margin-top: 15px;
+font-family: GT Eesti Pro Display;
+font-weight: 300;
+font-style: Thin;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 2%;
+vertical-align: middle;
+margin-bottom: 10px;
+color: #1C1C1C;
+}
+.our-prodict-li-2{
+font-family: GT Eesti Pro Display Regular;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0.5px;
+}
+footer{
+width: 1440px;
+height: 235px;
+background-color: #1C1C1C;
+margin-top: 70px;
+padding-top: 40px;
+}
+.footer-first-tab{
+width: 262px;
+margin-right: 40px;
+height: 97px;
+}
+.footer-all{
+width: 1199px;
+height: 155px;
+margin-left: 120.05px;
+display: flex;
+
+}
+.footer-first-tab>li{
+font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 14px;color: white;
+line-height: 100%;
+letter-spacing: 2%;
+margin-top: 15px;
+}
+.footer-second-tab{
+width: 106px;
+height: 146px;
+margin-left: 40px;
+margin-right: 40px;}
+
+.footer-second-tab>li{
+font-family: GT Eesti Pro Display Meduim;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;color: white;;
+line-height: 100%;
+letter-spacing: 2%;
+text-transform: uppercase;
+margin-bottom: 20px;
+}
+.footer-second-tab>div{
+display: flex;
+gap: 15px; 
+flex-direction: column;
+height: 110px;
+}
+.footer-second-tab>div>a{
+font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 2%;
+color: white;
+text-decoration: none;
+height: 10px;
+}
+
+.footer-thirst-tab{
+margin-left: 40px;
+margin-right: 40px;
+width: 126px;
+height: 96px;}
+.footer-all>img{
+height: 155px;}
+.footer-thirst-tab>li{
+font-family: GT Eesti Pro Display Meduim;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+color: white;
+margin-bottom: 20px;
+line-height: 100%;
+letter-spacing: 2%;
+text-transform: uppercase;
+}
+.footer-thirst-tab>div{
+display: flex;
+flex-direction: column;
+
+gap: 15px;
+font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 2%;
+}
+.footer-thirst-tab>div>a{
+text-decoration: none;
+color: white;}
+.footer-four-tab{
+margin-left: 40px;
+color: white;
+}
+.footer-four-tab>li{
+margin-bottom: 20px;
+font-family: GT Eesti Pro Display Meduim;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 2%;
+text-transform: uppercase;
+}
+.footer-four-tab>div{
+display: flex;
+flex-direction: column;
+gap:15px;
+font-family: GT Eesti Pro Display;
+font-weight: 350;
+font-style: Light;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 2%;
+}
+.footer-with-button{
+color: white;
+margin-left: 40px;
+}
+.li-footer-end{
+font-family: GT Eesti Pro Display Meduim;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 2%;
+text-transform: uppercase;
+height: 16px;
+width: 203px;
+}
+.li-footer-end-2{
+margin-top: 18px;
+margin-bottom: 10px;}
+.button-with-input{
+display: flex;
+}
+.button-with-input>input{
+width: 134px;
+height: 39px;
+border-top-left-radius: 3px;
+border-bottom-left-radius: 3px;
+border: none;
+outline: none;
+padding-left: 35px; 
+font-family: GT Eesti Pro Display Regular;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 2%;
+background-image: url(../img/Почта\ 1.png);
+    background-repeat: no-repeat;
+    background-position-y: 12px;
+    background-position-x: 10px;
+    
+}
+.button-with-input>input::placeholder{
+color: #BCCAD2;}
+.button-with-input>input:focus{
+outline: none; }
+.button-with-input>a{
+border: none;
+background-color: #799A0D;
+display: flex;
+justify-content: center;
+align-items: center;
+font-family: GT Eesti Pro Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0.5px;
+text-align: center;
+vertical-align: middle;
+text-transform: uppercase;
+border-top-right-radius: 3px;
+border-bottom-right-radius: 3px;
+width: 173px;
+height: 42px;
+position: relative;
+top:-1px;
+text-decoration: none;
+color: white;
+right: 12.5px;
+}
